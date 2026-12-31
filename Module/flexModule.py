@@ -357,7 +357,7 @@ def AtoB(title, a, b):
                                         },
                                         {
                                             "type": "text",
-                                            "text": "(0903更新)",
+                                            "text": "(0101更新)",
                                             "size": "xl",
                                             "weight": "bold",
                                             "align": "center",
